@@ -89,6 +89,8 @@ Meridian90改_220720
 |85|free| |short| |
 |86|free| |short| |
 |87|free| |short| |
-|※LEN-2|ERROR CODE|エラーコードを格納|short|アドレスはデータ長さ-2, 内容定義は次シート※LEN-1|CHECK SUM| |short|アドレスはデータ長さ-1, 内容定義は次シート90|COBS|ユーザー使用不可|short|COBS処理等で使用予定|
+|※LEN-2|ERROR CODE|エラーコードを格納|short|アドレスはデータ長さ-2, 内容定義は次シート|
+|※LEN-1|CHECK SUM| |short|アドレスはデータ長さ-1, 内容定義は次シート|
+|90|COBS|ユーザー使用不可|short|COBS処理等で使用予定|
 |91|COBS|ユーザー使用不可|short|COBS処理等で使用予定|
 
