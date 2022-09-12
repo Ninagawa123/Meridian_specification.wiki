@@ -93,7 +93,8 @@
 |Index[LEN-2]|ERROR CODE/CLOCK|bit 15|bool : PC のESP32からのUDP受信エラー (0:エラーなし、1:エラー検出)|
 | | |bit 14|bool : ESP32のPCからのUDP受信エラー (0:エラーなし、1:エラー検出)|
 | | |bit 13|bool : TeensyのESPからのSPI受信エラー (0:エラーなし、1:エラー検出)|
-| | |bit 12|bool : ESP32 のTeensyからのSPI受信エラー (0:エラーなし、1:エラー検出)| |bit 11|bool : Teensyのシステムディレイ(0:エラーなし、1:エラー検出)|
+| | |bit 12|bool : ESP32 のTeensyからのSPI受信エラー (0:エラーなし、1:エラー検出)|
+| | |bit 11|bool : Teensyのシステムディレイ(0:エラーなし、1:エラー検出)|
 | | |bit 10|bool : ESP32のPCからのUDPフレームスキップエラー (0:エラーなし、1:エラー検出)|
 | | |bit 9|bool : TeensyのESP経由PCからのUDPフレームスキップエラー (0:エラーなし、1:エラー検出)|
 | | |bit 8|bool : PCのESP経由TeensyからのUDPフレームスキップエラー (0:エラーなし、1:エラー検出)|
