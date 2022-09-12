@@ -1,5 +1,6 @@
 [Home](https://github.com/Ninagawa123/Meridian_specification/wiki)  
 [Meridim90_INDEX](https://github.com/Ninagawa123/Meridian_specification/wiki/Meridim90_INDEX)  
 [Meridim90_COMMAND](https://github.com/Ninagawa123/Meridian_specification/wiki/Meridim90_COMMAND)  
+[bone_link_joint](https://github.com/Ninagawa123/Meridian_specification/wiki/bone_link_joint)  
 [TWIN](https://github.com/Ninagawa123/Meridian_TWIN)  
 [LITE](https://github.com/Ninagawa123/Meridian_LITE)  
