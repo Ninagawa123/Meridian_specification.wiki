@@ -90,7 +90,7 @@
 |Index[21]|サーボID L0 データ|short|デフォルトはdegree小数点２位までx100|
 | | |...| |
 | | |...| |
-|Index[LEN-2]|ERROR CODE/CLOCK|bit 15|bool : PC のESP32からのUDP受信エラー (0:エラーなし、1:エラー検出)|
+|Index[LEN-2]|ERROR CODE|bit 15|bool : PC のESP32からのUDP受信エラー (0:エラーなし、1:エラー検出)|
 | | |bit 14|bool : ESP32のPCからのUDP受信エラー (0:エラーなし、1:エラー検出)|
 | | |bit 13|bool : TeensyのESPからのSPI受信エラー (0:エラーなし、1:エラー検出)|
 | | |bit 12|bool : ESP32 のTeensyからのSPI受信エラー (0:エラーなし、1:エラー検出)|
