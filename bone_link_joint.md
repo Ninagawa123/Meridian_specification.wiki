@@ -7,15 +7,15 @@ CG系ソフトとの対応表
 |Meridian(joint)|Meridian(link)|骨の名称|Unity/VRM|Blender|UE4|
 |:----|:----|:----|:----|:----|:----|
 |c_basejoint|c_pelvis|骨盤|Hips|Hips|pelvis|
-|l_hipjoint_yaw|l_upperleg_y|股関節1| | | |
-|l_hipjoint_roll|l_upperleg_r|股関節2| | | |
-|l_upperlegjoint_pitch|l_upperleg_p|左大腿骨|LeftUpperLeg|Left leg|thigh_l|
-|l_kneejoint_pitch|l_knee_p|左膝| | | |
-|l_lowerlegjoint_pitch|l_lowerleg_p|左脛骨|LeftLowerLeg|Left knee|calf_l|
+|l_hipjoint_yaw|l_upperleg_y|股関節y| | | |
+|l_hipjoint_roll|l_upperleg_r|股関節r| | | |
+|l_upperlegjoint_pitch|l_upperleg_p|左大腿骨p|LeftUpperLeg|Left leg|thigh_l|
+|l_kneejoint_pitch|l_knee_p|左膝p| | | |
+|l_lowerlegjoint_pitch|l_lowerleg_p|左脛骨p|LeftLowerLeg|Left knee|calf_l|
 |l_anklejoint_pitch|l_ankle_p|左踵p| | | |
 |l_anklejoint_yaw|l_ankle_y|左踵y| | | |
-|l_footjoint_roll|l_foot_r|左足・足根骨|LeftFoot|Left ankle|foot_l|
-|l_toejoint_pitch|l_toe_p|左つま先・趾骨|LeftToes|Left toe|ball_l|
+|l_footjoint_roll|l_foot_r|左足r・足根骨r|LeftFoot|Left ankle|foot_l|
+|l_toejoint_pitch|l_toe_p|左つま先p・趾骨p|LeftToes|Left toe|ball_l|
 | | |　　| | | |
 |c_spine1joint_roll|c_spine1_r|背骨1r|Spine|Spine|spline_01|
 |c_spine1joint_pitch|c_spine1_p|背骨1p| | | |
@@ -39,7 +39,7 @@ CG系ソフトとの対応表
 |l_eyejoint_yaw|l_eye_y|左目y|LeftEye| | |
 |l_eyejoint_pitch|l_eye_p|左目p| | | |
 |l_eyejoint_roll|l_eye_r|左目r| | | |
-|c_jawjoint_pitch|c_jaw_p|顎|Jaw| | |
+|c_jawjoint_pitch|c_jaw_p|顎p|Jaw| | |
 | | |　　| | | |
 |l_claviclejoint_yaw|l_clavicle_y|左鎖骨y| | | |
 |l_claviclejoint_roll|l_clavicle_r|左鎖骨r| | | |
@@ -75,6 +75,3 @@ CG系ソフトとの対応表
 | | |　　| | | |
 | | |区切りとなるボーン|LastBone| | |
 | |base_link|基準となるリンク| | | |
-
-
-顔表情や指、背骨の関節増など、倍ぐらいに増やします。（後回し）
